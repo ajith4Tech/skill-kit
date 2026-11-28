@@ -1,6 +1,6 @@
 # Non-profit AI Skill Kit
 
-11 skills for Google Antigravity that help your organisation use AI agents safely and consistently.
+12 skills for Google Antigravity that help your organisation use AI agents safely and consistently.
 
 ## Folder layout
 
@@ -29,7 +29,9 @@ Each skill is a folder with one file inside called `SKILL.md`. The folder name i
     │   └── SKILL.md
     ├── meeting-to-actions/
     │   └── SKILL.md
-    └── impact-claims-checker/
+    ├── impact-claims-checker/
+    │   └── SKILL.md
+    └── skill-writer/
         └── SKILL.md
 ```
 
@@ -70,6 +72,14 @@ Each skill is a folder with one file inside called `SKILL.md`. The folder name i
 | --- | --- | --- | --- |
 | `.agents/skills/meeting-to-actions/SKILL.md` | Meeting to actions | Turns meeting notes into decisions and an action table with owners and dates | org-data-guardrails |
 | `.agents/skills/impact-claims-checker/SKILL.md` | Impact claims checker | Checks public writing for claims the data doesn't support and suggests honest rewrites | org-data-guardrails |
+
+### Build your own
+
+| Folder path | Skill | What it does | Needs these skills too |
+| --- | --- | --- | --- |
+| `.agents/skills/skill-writer/SKILL.md` | Skill writer | Asks you a few questions and writes a new skill in the kit's format, so you can add your own | org-data-guardrails |
+
+Try it: *"Use the skill-writer skill to help me make a skill for writing volunteer thank-you messages."*
 
 ## Setting up
 
